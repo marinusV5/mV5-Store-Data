@@ -50,6 +50,18 @@
       "value": "Lolbird 24 world (home)/Lolbird 24 world (home).exe",
       "IsGame": true,
       "CategoryGroup": "Native"
+    },
+    {
+      "name": "Lolbird Split",
+      "author": "mV5menu",
+      "description": "Lolbird wordt naar een hoger niveau getild! Ga nu de splitscreen-uitdaging aan tegen je vrienden of speel solo tegen een slimme bot.",
+      "version": "1.0",
+      "image_path": "lolbird-split/assets/lolbird.png",
+      "icon_url": "https://i.imgur.com/Ue1qyWx.png",
+      "download_url": "https://github.com/marinusV5/mV5-Store-Data/releases/download/v1.0/Lolbird-split.zip",
+      "value": "lolbird-split/LolbirdMultiplayer.exe",
+      "IsGame": true,
+      "CategoryGroup": "Native"
     }
   ]
 }
