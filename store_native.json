@@ -80,10 +80,10 @@
       "author": "mV5menu",
       "description": "De lolbirds komen samen in deze speciale kerstgame om samen de dorpen in de lolbird wereld schoon te maken. nu in 3d"
       "version": "1.0",
-      "image_path": "lolbird-sneeuwschuiver\lolbird-sneeuwschuiver.jpg",
+      "image_path": "lolbird-sneeuwschuiver/lolbird-sneeuwschuiver.jpg",
       "icon_url": "https://imgur.com/6097FlK.jpg",
       "download_url": "https://github.com/marinusV5/mV5-Store-Data/releases/download/v1.0/lolbird-sneeuwschuiver.zip",
-      "value": "lolbird-sneeuwschuiver\Lolbird-Sneeuwschuiver.exe",
+      "value": "lolbird-sneeuwschuiver/Lolbird-Sneeuwschuiver.exe",
       "IsGame": true,
       "CategoryGroup": "Native"
     }
